@@ -1,0 +1,15 @@
+.hello {
+  padding: 2rem 1rem;
+}
+
+.hello h1 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.description {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #64748b;
+}
